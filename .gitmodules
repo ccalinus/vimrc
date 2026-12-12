@@ -103,3 +103,6 @@
 [submodule "bundle/claude.vim.git"]
 	path = bundle/claude.vim.git
 	url = https://github.com/pasky/claude.vim.git
+[submodule "bundle/spotdiff.vim.git"]
+	path = bundle/spotdiff.vim.git
+	url = https://github.com/rickhowe/spotdiff.vim.git
